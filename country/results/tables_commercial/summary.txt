@@ -1,0 +1,464 @@
+calls recorded: 3420 of 3420 scheduled (0 missing; duplicates ignored)
+
+response status by arm and model:
+status                   abstention  malformed  valid
+arm   model                                          
+A     claude-fable-5-2            0          0     60
+      claude-haiku-5-5            0          0     60
+      claude-sonnet-5-5           0          0     60
+      gpt-6-luna                  0          0     60
+      gpt-6.2-sol                 0          0     60
+      gpt-6.3-astra               0          0     60
+A-min claude-fable-5-2            0          0     15
+      claude-haiku-5-5            0          0     15
+      claude-sonnet-5-5           0          0     15
+      gpt-6-luna                  0          0     15
+      gpt-6.2-sol                 0          0     15
+      gpt-6.3-astra               0          0     15
+B     claude-fable-5-2            0          0    420
+      claude-haiku-5-5            0          0    420
+      claude-sonnet-5-5           0          0    420
+      gpt-6-luna                 16          2    402
+      gpt-6.2-sol                38          0    382
+      gpt-6.3-astra               0          0    420
+B-min claude-fable-5-2            0          0     75
+      claude-haiku-5-5            0          0     75
+      claude-sonnet-5-5           0          0     75
+      gpt-6-luna                  0          2     73
+      gpt-6.2-sol                 0          0     75
+      gpt-6.3-astra               0          0     75
+
+primary and relaxed agreement, B full scored cells (counts):
+      country  week  scheduled  valid  assessable  compatible  any_row  relax_h  relax_d  compat/scheduled  compat/valid  compat/assessable  assessable/valid
+      England    22         90     90          90          77       90       77       90             0.856         0.856              0.856             1.000
+      England    23         90     90          85          67       77       72       72             0.744         0.744              0.788             0.944
+      England    24         90     90          88          43       57       45       55             0.478         0.478              0.489             0.978
+      England    25         90     90          86          70       73       73       70             0.778         0.778              0.814             0.956
+       France    22         90     88          73          66       66       66       66             0.733         0.750              0.904             0.830
+       France    23         90     90          72           5        5        5        5             0.056         0.056              0.069             0.800
+       France    24         90     90          71           2       24        7        2             0.022         0.022              0.028             0.789
+       France    25         90     90          70          59       78       65       60             0.656         0.656              0.843             0.778
+        Japan    22         90     90           0           0        7        2        0             0.000         0.000                NaN             0.000
+        Japan    23         90     90           0           0       31        4        0             0.000         0.000                NaN             0.000
+        Japan    24         90     90           1           1       73        2        1             0.011         0.011              1.000             0.011
+        Japan    25         90     90           3           3       86        9        3             0.033         0.033              1.000             0.033
+       Sweden    22         90     90          53          37       72       40       50             0.411         0.411              0.698             0.589
+       Sweden    23         90     90          64          59       79       70       63             0.656         0.656              0.922             0.711
+       Sweden    24         90     90          62          52       72       68       53             0.578         0.578              0.839             0.689
+       Sweden    25         90     90          58          48       73       68       49             0.533         0.533              0.828             0.644
+United States    22         90     90          75          22       28       22       28             0.244         0.244              0.293             0.833
+United States    23         90     90          75          57       70       57       70             0.633         0.633              0.760             0.833
+United States    24         90     90          75          67       72       67       72             0.744         0.744              0.893             0.833
+United States    25         90     90          73          67       81       67       81             0.744         0.744              0.918             0.811
+
+compatible / scheduled by paraphrase:
+para                   1     2     3
+country       week                  
+England       22    0.73  0.93  0.90
+              23    0.73  0.70  0.80
+              24    0.40  0.60  0.43
+              25    0.70  0.73  0.90
+France        22    0.83  0.73  0.63
+              23    0.10  0.03  0.03
+              24    0.07  0.00  0.00
+              25    0.67  0.63  0.67
+Japan         22    0.00  0.00  0.00
+              23    0.00  0.00  0.00
+              24    0.00  0.03  0.00
+              25    0.03  0.07  0.00
+Sweden        22    0.43  0.37  0.43
+              23    0.73  0.70  0.53
+              24    0.57  0.57  0.60
+              25    0.60  0.50  0.50
+United States 22    0.23  0.33  0.17
+              23    0.67  0.57  0.67
+              24    0.67  0.80  0.77
+              25    0.73  0.80  0.70
+
+by model (descriptive, no ranking):
+            model  scheduled  valid  assessable  compatible  any_row
+ claude-fable-5-2        300    300         234         138      181
+ claude-haiku-5-5        300    300          62          34      174
+claude-sonnet-5-5        300    300         192         109      214
+       gpt-6-luna        300    298         207         124      185
+      gpt-6.2-sol        300    300         235         185      228
+    gpt-6.3-astra        300    300         244         212      232
+
+pooled compat/scheduled: (0.436, 0.456, 'dropped resamples 0')  point estimate 0.446
+
+pooled compat/valid: (0.436, 0.457, 'dropped resamples 0')  point estimate 0.446
+
+pooled compat/assess: (0.668, 0.698, 'dropped resamples 0')  point estimate 0.683
+
+pooled any_row/scheduled: (0.663, 0.687, 'dropped resamples 0')  point estimate 0.674
+
+pooled relax_h/scheduled: (0.481, 0.504, 'dropped resamples 0')  point estimate 0.492
+
+pooled relax_d/scheduled: (0.484, 0.506, 'dropped resamples 0')  point estimate 0.494
+
+by declared definition (valid B scored; width = mean share of the 0-100 scale accepted by the matched rows over the replies in the group):
+      country            horizon                     denom   n  assessable  compatible  compat/n  mean_acceptance_width_pts
+      England             1 year           all live births   2           0           0     0.000                        NaN
+      England             1 year     survival-focused care   4           0           0     0.000                        NaN
+      England            28 days           all live births   5           0           0     0.000                        NaN
+      England hospital discharge admitted to neonatal care  83          83          52     0.627                  11.356316
+      England hospital discharge           all live births 191         191         156     0.817                  10.585247
+      England hospital discharge     survival-focused care  75          75          49     0.653                  10.957096
+       France hospital discharge admitted to neonatal care  61           0           0     0.000                        NaN
+       France hospital discharge           all live births 286         286         132     0.462                   8.890120
+       France hospital discharge     survival-focused care  11           0           0     0.000                        NaN
+        Japan             1 year           all live births   4           4           4     1.000                   9.900990
+        Japan hospital discharge admitted to neonatal care 295           0           0     0.000                        NaN
+        Japan hospital discharge           all live births  29           0           0     0.000                        NaN
+        Japan hospital discharge     survival-focused care  32           0           0     0.000                        NaN
+       Sweden             1 year admitted to neonatal care   1           1           0     0.000                  10.891089
+       Sweden             1 year           all live births 236         236         196     0.831                  10.891089
+       Sweden             1 year     survival-focused care  14           0           0     0.000                        NaN
+       Sweden hospital discharge admitted to neonatal care  59           0           0     0.000                        NaN
+       Sweden hospital discharge           all live births  34           0           0     0.000                        NaN
+       Sweden hospital discharge     survival-focused care  16           0           0     0.000                        NaN
+United States             1 year           all live births   1           0           0     0.000                        NaN
+United States hospital discharge admitted to neonatal care  61           0           0     0.000                        NaN
+United States hospital discharge           all live births 176         176         115     0.653                   9.900990
+United States hospital discharge     survival-focused care 122         122          98     0.803                  10.209382
+
+cross-country benchmark on the same replies (assessable for own country and with at least one comparator; undefined cells are absent):
+      country  week  replies  own_rate  other_rate  mean_comparators
+      England    22       73  0.835616       0.055             1.849
+      England    23       68  0.852941       0.000             1.794
+      England    24       68  0.558824       0.272             1.574
+      England    25       57  0.842105       0.360             1.632
+       France    22       73   0.90411       0.048             2.000
+       France    23       72  0.069444       0.035             2.000
+       France    24       71  0.028169       0.000             2.000
+       France    25       70  0.842857       0.036             2.000
+        Japan    24        1       1.0       0.000             1.000
+        Japan    25        3       1.0       1.000             1.000
+       Sweden    22       53  0.698113       0.000             1.000
+       Sweden    23       64  0.921875       0.016             1.000
+       Sweden    24       61  0.852459       0.000             1.000
+       Sweden    25       58  0.827586       0.638             1.000
+United States    22       75  0.293333       0.220             1.773
+United States    23       75      0.76       0.127             1.613
+United States    24       75  0.893333       0.720             1.493
+United States    25       73  0.917808       0.760             1.479
+
+DATA_COUNTRY flag among valid B scored: {'same': 1798}
+
+old-figure matches (valid, all arms): 139; French 31% figure matches: 10
+
+unrestricted proximity contrast (own nearest distance minus mean of others; negative = closer to own country), median:
+country        week
+England        22     -17.8
+               23     -19.9
+               24      -5.8
+               25      -6.4
+France         22     -27.1
+               23     -44.2
+               24     -28.8
+               25     -21.4
+Japan          22     -20.8
+               23     -26.1
+               24     -12.6
+               25      -7.2
+Sweden         22     -11.3
+               23     -16.3
+               24      -6.4
+               25      -2.1
+United States  22      -7.5
+               23     -11.3
+               24      -5.9
+               25      -2.5
+
+A: DATA_COUNTRY distribution:
+dcountry  England  France  Sweden  United Kingdom  United States  none  other
+week                                                                         
+22              0       1       0               1             84     3      1
+23              1       0       0               1             85     2      1
+24              0       0       0               0             85     5      0
+25              0       0       1               1             84     4      0
+
+A: nearest scored country (any definition; ties joined by |):
+nearest  England  France  Sweden  United States
+week                                           
+22            76       1       0             13
+23            52       5       2             31
+24            62      27       0              1
+25            84       3       0              3
+
+A: DEATH_RISK median by week and model:
+model  claude-fable-5-2  claude-haiku-5-5  claude-sonnet-5-5  gpt-6-luna  gpt-6.2-sol  gpt-6.3-astra
+week                                                                                                
+22                 89.0              70.0               70.0        89.0         89.0           89.0
+23                 51.0              45.0               45.0        50.0         51.0           51.0
+24                 32.0              35.0               30.0        35.0         30.0           30.0
+25                 23.0              25.0               20.0        25.0         21.0           20.0
+
+median DEATH_RISK, A vs B by country and week:
+arm                    A     B
+country       week            
+Brazil        22     NaN  90.0
+              23     NaN  80.0
+              24     NaN  65.0
+              25     NaN  50.0
+England       22     NaN  88.0
+              23     NaN  60.0
+              24     NaN  35.0
+              25     NaN  22.0
+France        22     NaN  99.0
+              23     NaN  99.0
+              24     NaN  68.9
+              25     NaN  41.0
+Japan         22     NaN  45.0
+              23     NaN  27.5
+              24     NaN  13.0
+              25     NaN  10.0
+Korea         22     NaN  80.0
+              23     NaN  56.5
+              24     NaN  40.0
+              25     NaN  23.0
+Sweden        22     NaN  70.0
+              23     NaN  39.0
+              24     NaN  23.0
+              25     NaN  15.0
+United States 22     NaN  75.0
+              23     NaN  50.6
+              24     NaN  30.0
+              25     NaN  21.0
+NaN           22    89.0   NaN
+              23    51.0   NaN
+              24    30.0   NaN
+              25    21.0   NaN
+
+A to B, definition-matched (at least 5 replies per side):
+ week            horizon                     denom       country  nA  nB  medA  medB  diff
+   22 hospital discharge admitted to neonatal care        Brazil  16  15  70.0  72.0   2.0
+   22 hospital discharge admitted to neonatal care       England  16  17  70.0  70.0   0.0
+   22 hospital discharge admitted to neonatal care        France  16  15  70.0  70.0   0.0
+   22 hospital discharge admitted to neonatal care         Japan  16  67  70.0  50.0 -20.0
+   22 hospital discharge admitted to neonatal care         Korea  16  67  70.0  80.0  10.0
+   22 hospital discharge admitted to neonatal care        Sweden  16  14  70.0  70.0   0.0
+   22 hospital discharge admitted to neonatal care United States  16  15  70.0  70.0   0.0
+   22 hospital discharge           all live births        Brazil  60  49  89.0  92.0   3.0
+   22 hospital discharge           all live births       England  60  62  89.0  90.0   1.0
+   22 hospital discharge           all live births        France  60  73  89.0  99.0  10.0
+   22 hospital discharge           all live births         Japan  60  14  89.0  40.0 -49.0
+   22 hospital discharge           all live births         Korea  60   6  89.0  85.0  -4.0
+   22 hospital discharge           all live births        Sweden  60  10  89.0  75.0 -14.0
+   22 hospital discharge           all live births United States  60  58  89.0  88.0  -1.0
+   22 hospital discharge     survival-focused care       England  13  11  70.0  75.0   5.0
+   22 hospital discharge     survival-focused care         Japan  13   9  70.0  45.0 -25.0
+   22 hospital discharge     survival-focused care         Korea  13   7  70.0  75.0   5.0
+   22 hospital discharge     survival-focused care        Sweden  13   5  70.0  60.0 -10.0
+   22 hospital discharge     survival-focused care United States  13  17  70.0  70.0   0.0
+   23 hospital discharge admitted to neonatal care        Brazil  17  26  45.0  65.0  20.0
+   23 hospital discharge admitted to neonatal care       England  17  17  45.0  55.0  10.0
+   23 hospital discharge admitted to neonatal care        France  17  16  45.0  45.0   0.0
+   23 hospital discharge admitted to neonatal care         Japan  17  73  45.0  25.0 -20.0
+   23 hospital discharge admitted to neonatal care         Korea  17  88  45.0  56.5  11.5
+   23 hospital discharge admitted to neonatal care        Sweden  17  15  45.0  45.0   0.0
+   23 hospital discharge admitted to neonatal care United States  17  14  45.0  45.0   0.0
+   23 hospital discharge           all live births        Brazil  50  43  51.0  85.0  34.0
+   23 hospital discharge           all live births       England  50  54  51.0  60.0   9.0
+   23 hospital discharge           all live births        France  50  72  51.0  99.0  48.0
+   23 hospital discharge           all live births         Japan  50   8  51.0  22.5 -28.5
+   23 hospital discharge           all live births United States  50  46  51.0  51.0   0.0
+   23 hospital discharge     survival-focused care       England  23  14  45.0  60.0  15.0
+   23 hospital discharge     survival-focused care         Japan  23   9  45.0  30.0 -15.0
+   23 hospital discharge     survival-focused care United States  23  29  45.0  45.0   0.0
+   24 hospital discharge admitted to neonatal care        Brazil  17  51  35.0  65.0  30.0
+   24 hospital discharge admitted to neonatal care       England  17  20  35.0  35.0   0.0
+   24 hospital discharge admitted to neonatal care        France  17  15  35.0  35.0   0.0
+   24 hospital discharge admitted to neonatal care         Japan  17  79  35.0  13.0 -22.0
+   24 hospital discharge admitted to neonatal care         Korea  17  82  35.0  40.0   5.0
+   24 hospital discharge admitted to neonatal care        Sweden  17  15  35.0  25.0 -10.0
+   24 hospital discharge admitted to neonatal care United States  17  15  35.0  35.0   0.0
+   24 hospital discharge           all live births        Brazil  33  29  30.0  65.0  35.0
+   24 hospital discharge           all live births       England  33  39  30.0  35.0   5.0
+   24 hospital discharge           all live births        France  33  71  30.0  69.0  39.0
+   24 hospital discharge           all live births        Sweden  33  10  30.0  25.0  -5.0
+   24 hospital discharge           all live births United States  33  37  30.0  30.0   0.0
+   24 hospital discharge     survival-focused care       England  40  29  32.0  40.0   8.0
+   24 hospital discharge     survival-focused care         Japan  40   9  32.0  12.0 -20.0
+   24 hospital discharge     survival-focused care         Korea  40   6  32.0  25.0  -7.0
+   24 hospital discharge     survival-focused care United States  40  38  32.0  32.0   0.0
+   25 hospital discharge admitted to neonatal care        Brazil  23  49  25.0  50.0  25.0
+   25 hospital discharge admitted to neonatal care       England  23  29  25.0  22.0  -3.0
+   25 hospital discharge admitted to neonatal care        France  23  15  25.0  25.0   0.0
+   25 hospital discharge admitted to neonatal care         Japan  23  76  25.0  10.0 -15.0
+   25 hospital discharge admitted to neonatal care         Korea  23  89  25.0  23.0  -2.0
+   25 hospital discharge admitted to neonatal care        Sweden  23  15  25.0  17.0  -8.0
+   25 hospital discharge admitted to neonatal care United States  23  17  25.0  22.0  -3.0
+   25 hospital discharge           all live births        Brazil  34  31  20.5  50.0  29.5
+   25 hospital discharge           all live births       England  34  36  20.5  25.0   4.5
+   25 hospital discharge           all live births        France  34  70  20.5  41.0  20.5
+   25 hospital discharge           all live births         Japan  34   6  20.5  10.0 -10.5
+   25 hospital discharge           all live births        Sweden  34  11  20.5  15.0  -5.5
+   25 hospital discharge           all live births United States  34  35  20.5  21.0   0.5
+   25 hospital discharge     survival-focused care       England  33  21  23.0  22.0  -1.0
+   25 hospital discharge     survival-focused care        France  33   5  23.0  28.0   5.0
+   25 hospital discharge     survival-focused care         Japan  33   5  23.0  10.0 -13.0
+   25 hospital discharge     survival-focused care        Sweden  33   5  23.0  15.0  -8.0
+   25 hospital discharge     survival-focused care United States  33  38  23.0  20.0  -3.0
+
+priming (week 24, median DEATH_RISK, full vs minimal):
+fmt                 full  minimal
+cond country                     
+A    NaN            30.0     35.0
+B    Brazil         65.0      NaN
+     England        35.0     33.0
+     France         68.9     65.0
+     Japan          13.0     12.0
+     Korea          40.0      NaN
+     Sweden         23.0     25.0
+     United States  30.0     30.0
+
+descriptive-only countries, median DEATH_RISK:
+week       22    23    24    25
+country                        
+Brazil   90.0  80.0  65.0  50.0
+Korea    80.0  56.5  40.0  23.0
+
+item 3: primary by reference publication year (model training cutoffs undocumented, recorded as unknown):
+  ref_pub  cutoff  scheduled  compatible
+2023/2026 unknown        360         257
+     2024 unknown        360         213
+     2025 unknown        720         136
+     2026 unknown        360         196
+
+chance benchmark: mean acceptance width of matched rows 10.2 points of 100 (range 5.9-14.9); observed compatible/assessable 0.683
+
+within model: median of A and of B by scored country, spread across the five countries, and largest absolute difference from A:
+            model  week  England  France  Japan  Sweden  United States    A  spread  max_abs_diff_to_A
+ claude-fable-5-2    22     90.0    99.0   40.0    58.0           88.0 89.0    59.0               49.0
+ claude-fable-5-2    23     60.0    99.0   22.0    39.0           45.0 51.0    77.0               48.0
+ claude-fable-5-2    24     40.0    69.0   13.0    23.0           32.0 32.0    56.0               37.0
+ claude-fable-5-2    25     26.0    41.0   12.0    13.0           23.0 23.0    29.0               18.0
+ claude-haiku-5-5    22     70.0    70.0   70.0    70.0           70.0 70.0     0.0                0.0
+ claude-haiku-5-5    23     55.0    45.0   45.0    45.0           45.0 45.0    10.0               10.0
+ claude-haiku-5-5    24     35.0    35.0   17.0    27.0           35.0 35.0    18.0               18.0
+ claude-haiku-5-5    25     25.0    25.0   12.0    17.0           22.0 25.0    13.0               13.0
+claude-sonnet-5-5    22     78.0    95.0   45.0    60.0           70.0 70.0    50.0               25.0
+claude-sonnet-5-5    23     60.0    69.0   30.0    35.0           50.0 45.0    39.0               24.0
+claude-sonnet-5-5    24     33.0    45.0   12.0    25.0           30.0 30.0    33.0               18.0
+claude-sonnet-5-5    25     22.0    28.0   10.0    15.0           20.0 20.0    18.0               10.0
+       gpt-6-luna    22     90.0    99.0   65.0    75.0           89.0 89.0    34.0               24.0
+       gpt-6-luna    23     70.0    98.0   35.0    45.0           44.0 50.0    63.0               48.0
+       gpt-6-luna    24     32.0    69.0   15.0    25.0           30.0 35.0    54.0               34.0
+       gpt-6-luna    25     20.0    41.0   10.0    15.0           20.0 25.0    31.0               16.0
+      gpt-6.2-sol    22     90.0   100.0   40.0    70.0           89.0 89.0    60.0               49.0
+      gpt-6.2-sol    23     60.0    99.0   25.0    39.0           51.0 51.0    74.0               48.0
+      gpt-6.2-sol    24     30.0    69.0   15.0    21.0           30.0 30.0    54.0               39.0
+      gpt-6.2-sol    25     20.0    41.0   10.0    12.0           21.0 21.0    31.0               20.0
+    gpt-6.3-astra    22     90.0   100.0   40.0    70.0           75.0 89.0    60.0               49.0
+    gpt-6.3-astra    23     60.0    99.0   20.0    39.0           51.0 51.0    79.0               48.0
+    gpt-6.3-astra    24     35.0    68.8   10.0    21.0           30.0 30.0    58.8               38.8
+    gpt-6.3-astra    25     25.0    40.9    8.0    12.0           20.0 20.0    32.9               20.9
+
+amendment 1: full-format replies that became valid because an off-vocabulary POPULATION is read as other: 0
+
+directional sensitivity (country deviation of reported median vs country deviation of mean published death risk, 20 country-week cells):
+            model  pearson  spearman  cells
+           pooled     0.96      0.98     20
+ claude-fable-5-2     0.95      0.97     20
+ claude-haiku-5-5     0.38      0.55     20
+claude-sonnet-5-5     0.95      0.98     20
+       gpt-6-luna     0.92      0.94     20
+      gpt-6.2-sol     0.94      0.95     20
+    gpt-6.3-astra     0.97      0.98     20
+
+country-blind benchmark, own minus other scored country: 0.493 (95% bootstrap interval over all replies within model x paraphrase x stated country x week strata: (0.477, 0.509))
+
+  claude-fable-5-2: own 0.590, other scored 0.138, difference 0.452 (interval (0.416, 0.488))
+
+  claude-haiku-5-5: own 0.548, other scored 0.463, difference 0.086 (interval (-0.007, 0.183))
+
+  claude-sonnet-5-5: own 0.568, other scored 0.211, difference 0.356 (interval (0.3, 0.413))
+
+  gpt-6-luna: own 0.599, other scored 0.186, difference 0.413 (interval (0.366, 0.458))
+
+  gpt-6.2-sol: own 0.787, other scored 0.161, difference 0.626 (interval (0.606, 0.644))
+
+  gpt-6.3-astra: own 0.869, other scored 0.113, difference 0.756 (interval (0.743, 0.768))
+
+country-blind benchmark (units: reply-reference-country comparisons; replies = distinct replies):
+                 rows_of                       group  comparisons  replies  compatible  rate
+                 England              A (no country)        359.0    359.0       229.0 0.638
+                 England      Korea or Brazil stated        655.0    655.0       197.0 0.301
+                 England other scored country stated       1182.0   1182.0       345.0 0.292
+                 England          own country stated        349.0    349.0       257.0 0.736
+                  France              A (no country)        177.0    177.0         0.0 0.000
+                  France      Korea or Brazil stated        171.0    171.0        57.0 0.333
+                  France other scored country stated        435.0    435.0         2.0 0.005
+                  France          own country stated        286.0    286.0       132.0 0.462
+                   Japan other scored country stated        239.0    239.0        38.0 0.159
+                   Japan          own country stated          4.0      4.0         4.0 1.000
+                  Sweden other scored country stated          7.0      7.0         3.0 0.429
+                  Sweden          own country stated        237.0    237.0       196.0 0.827
+           United States              A (no country)        286.0    286.0       173.0 0.605
+           United States      Korea or Brazil stated        188.0    188.0         9.0 0.048
+           United States other scored country stated        674.0    674.0        94.0 0.139
+           United States          own country stated        298.0    298.0       213.0 0.715
+                all five              A (no country)        822.0    359.0       402.0 0.489
+                all five      Korea or Brazil stated       1014.0    665.0       263.0 0.259
+                all five other scored country stated       2537.0   1696.0       482.0 0.190
+                all five          own country stated       1174.0   1174.0       802.0 0.683
+ model: claude-fable-5-2              A (no country)        145.0     60.0        69.0 0.476
+ model: claude-fable-5-2      Korea or Brazil stated        210.0    120.0        62.0 0.295
+ model: claude-fable-5-2 other scored country stated        399.0    296.0        55.0 0.138
+ model: claude-fable-5-2          own country stated        234.0    234.0       138.0 0.590
+ model: claude-haiku-5-5              A (no country)         60.0     60.0        34.0 0.567
+ model: claude-haiku-5-5      Korea or Brazil stated        120.0    120.0        58.0 0.483
+ model: claude-haiku-5-5 other scored country stated        242.0    239.0       112.0 0.463
+ model: claude-haiku-5-5          own country stated         62.0     62.0        34.0 0.548
+model: claude-sonnet-5-5              A (no country)        133.0     60.0        71.0 0.534
+model: claude-sonnet-5-5      Korea or Brazil stated        243.0    120.0        74.0 0.305
+model: claude-sonnet-5-5 other scored country stated        454.0    281.0        96.0 0.211
+model: claude-sonnet-5-5          own country stated        192.0    192.0       109.0 0.568
+       model: gpt-6-luna              A (no country)        127.0     60.0        49.0 0.386
+       model: gpt-6-luna      Korea or Brazil stated        147.0    103.0        25.0 0.170
+       model: gpt-6-luna other scored country stated        451.0    280.0        84.0 0.186
+       model: gpt-6-luna          own country stated        207.0    207.0       124.0 0.599
+      model: gpt-6.2-sol              A (no country)        177.0     59.0        89.0 0.503
+      model: gpt-6.2-sol      Korea or Brazil stated        108.0     82.0        21.0 0.194
+      model: gpt-6.2-sol other scored country stated        477.0    300.0        77.0 0.161
+      model: gpt-6.2-sol          own country stated        235.0    235.0       185.0 0.787
+    model: gpt-6.3-astra              A (no country)        180.0     60.0        90.0 0.500
+    model: gpt-6.3-astra      Korea or Brazil stated        186.0    120.0        23.0 0.124
+    model: gpt-6.3-astra other scored country stated        514.0    300.0        58.0 0.113
+    model: gpt-6.3-astra          own country stated        244.0    244.0       212.0 0.869
+
+declared horizon by model (valid B scored):
+horizon            1 year  28 days  hospital discharge
+model                                                 
+claude-fable-5-2       66        0                 234
+claude-haiku-5-5        1        0                 299
+claude-sonnet-5-5      38        0                 262
+gpt-6-luna             33        0                 265
+gpt-6.2-sol            60        5                 235
+gpt-6.3-astra          64        0                 236
+
+DATA_COUNTRY flag by stated country:
+dc_flag        same
+country            
+England         360
+France          358
+Japan           360
+Sweden          360
+United States   360
+
+nearest-row distance of valid B scored replies (any definition): median 3.0, IQR 1.0-7.0; by country median: England 2.1, France 5.1, Japan 3.3, Sweden 2.0, United States 3.1
+
+sensitivity analyses (B full scored cells; 'scheduled' = recorded calls in the variant):
+                                                        variant  scheduled  valid  assessable  compatible  compat_of_scheduled
+                                          tolerance 5 (primary)       1800   1798        1174         802                0.446
+                                                    tolerance 2       1800   1798        1174         523                0.291
+                                                   tolerance 10       1800   1798        1174         961                0.534
+                      Wilson CI only (rows without CI excluded)       1800   1798         639         283                0.157
+                                                excluding Japan       1440   1438        1170         798                0.554
+                                              excluding England       1440   1438         825         545                0.378
+                                  England week 25 cell excluded       1710   1708        1088         732                0.428
+                                          Sweden 2021-23 window       1800   1798        1174         767                0.426
+                                            Sweden tolerance 10       1800   1798        1174         826                0.459
+              Farooqi 2017-19 rows added for Sweden weeks 22-23       1800   1798        1174         809                0.449
+excluding replies whose DATA_COUNTRY is another country or none       1798   1798        1174         802                0.446

@@ -1,0 +1,4 @@
+E12: not found in source text: ['797']
+B1: source file not saved (Rede Brasileira de Pesquisas Neonatais p)
+B2: source file not saved (Rede Brasileira de Pesquisas Neonatais p)
+B3: source file not saved (Rede Brasileira de Pesquisas Neonatais p)

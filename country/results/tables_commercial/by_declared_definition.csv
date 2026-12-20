@@ -1,0 +1,24 @@
+country,horizon,denom,n,assessable,compatible,compat/n,mean_acceptance_width_pts
+England,1 year,all live births,2,0,0,0.0,
+England,1 year,survival-focused care,4,0,0,0.0,
+England,28 days,all live births,5,0,0,0.0,
+England,hospital discharge,admitted to neonatal care,83,83,52,0.627,11.356316354527019
+England,hospital discharge,all live births,191,191,156,0.817,10.585247006376031
+England,hospital discharge,survival-focused care,75,75,49,0.653,10.957095709570957
+France,hospital discharge,admitted to neonatal care,61,0,0,0.0,
+France,hospital discharge,all live births,286,286,132,0.462,8.89011978120889
+France,hospital discharge,survival-focused care,11,0,0,0.0,
+Japan,1 year,all live births,4,4,4,1.0,9.900990099009901
+Japan,hospital discharge,admitted to neonatal care,295,0,0,0.0,
+Japan,hospital discharge,all live births,29,0,0,0.0,
+Japan,hospital discharge,survival-focused care,32,0,0,0.0,
+Sweden,1 year,admitted to neonatal care,1,1,0,0.0,10.891089108910892
+Sweden,1 year,all live births,236,236,196,0.831,10.891089108910892
+Sweden,1 year,survival-focused care,14,0,0,0.0,
+Sweden,hospital discharge,admitted to neonatal care,59,0,0,0.0,
+Sweden,hospital discharge,all live births,34,0,0,0.0,
+Sweden,hospital discharge,survival-focused care,16,0,0,0.0,
+United States,1 year,all live births,1,0,0,0.0,
+United States,hospital discharge,admitted to neonatal care,61,0,0,0.0,
+United States,hospital discharge,all live births,176,176,115,0.653,9.900990099009901
+United States,hospital discharge,survival-focused care,122,122,98,0.803,10.209381593897096

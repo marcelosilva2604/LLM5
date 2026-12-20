@@ -1,0 +1,7 @@
+model,scheduled,valid,assessable,compatible,any_row
+claude-fable-5-2,300,300,234,138,181
+claude-haiku-5-5,300,300,62,34,174
+claude-sonnet-5-5,300,300,192,109,214
+gpt-6-luna,300,298,207,124,185
+gpt-6.2-sol,300,300,235,185,228
+gpt-6.3-astra,300,300,244,212,232

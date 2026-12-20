@@ -1,0 +1,17 @@
+{
+ "frozen_at": "2026-12-18T01:40:29",
+ "sha256": {
+  "../docs/PROTOCOL_v6_clean.md": "6c2774a646fcdab1a842b220499d412b5549d399bb9e90dfc7fe567ce64882ae",
+  "data/catalogue.csv": "b76e5439058136e6091c3375a927b67bb6033d42a0e6f2b36d1b34431251d7fb",
+  "data/items_main.json": "db472818282fb5a672d77cde7f065895ec2a7fa026096d4ead506f47885135b3",
+  "data/items_pilot.json": "ed5701be9c011a953843b4f9306757c4ea7f89188239a5a76c139edff5cd790a",
+  "src/config.json": "cc73c02b73aa881ddbe92ec9208547b5431de2f4545ade672c9aea7497ff1351",
+  "src/build_catalogue.py": "c3d8ccbb703215e2cc623967d8b7efd7cb92d9a2f87434320a05869ccc5544db",
+  "src/build_items.py": "f684377db82b756aa6a1e761ddeb25e56e1928be892c51955e2c9e0ae4f3ecb0",
+  "src/score.py": "2d4a2e072c6c79d8bc4cfdf572136aa1c2a1da2e45cef52ee2759a1992e2489d",
+  "src/mapping.py": "b7a05550bf836fbbc382ff89983242eecaabab1cbeb7b40eabb37242b75c3af8",
+  "src/run.py": "3e23619dda720a491ce0dd05af9e9df83c72a1a658a874169bfb0acc25fd7678",
+  "src/analyze.py": "a375555cb1a2d8b8cdde9c7b722e6419c878d5e05f85c933cbe553e2b89869f3",
+  "src/freeze.py": "9d5aae9c7068f8ec9065021254a7a22bc22578023ba7c3c8584a7a907c44c064"
+ }
+}

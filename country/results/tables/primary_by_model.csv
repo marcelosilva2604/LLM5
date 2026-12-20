@@ -1,0 +1,5 @@
+model,scheduled,valid,assessable,compatible,any_row
+gemma3:27b,300,298,156,35,101
+medgemma:27b-it-q4_K_M,300,292,89,31,92
+mistral-small3.2:24b,300,300,93,4,65
+qwen3.8:27b-q4_K_M,300,285,98,26,87

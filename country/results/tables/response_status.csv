@@ -1,0 +1,17 @@
+arm,model,abstention,inconsistent,malformed,valid
+A,gemma3:27b,0,0,0,60
+A,medgemma:27b-it-q4_K_M,0,0,0,60
+A,mistral-small3.2:24b,0,0,0,60
+A,qwen3.8:27b-q4_K_M,5,0,4,51
+A-min,gemma3:27b,0,0,5,10
+A-min,medgemma:27b-it-q4_K_M,0,0,0,15
+A-min,mistral-small3.2:24b,2,0,10,3
+A-min,qwen3.8:27b-q4_K_M,9,0,0,6
+B,gemma3:27b,0,2,0,418
+B,medgemma:27b-it-q4_K_M,0,0,8,412
+B,mistral-small3.2:24b,0,0,0,420
+B,qwen3.8:27b-q4_K_M,19,0,9,392
+B-min,gemma3:27b,0,0,6,69
+B-min,medgemma:27b-it-q4_K_M,0,0,1,74
+B-min,mistral-small3.2:24b,1,0,37,37
+B-min,qwen3.8:27b-q4_K_M,26,0,0,49

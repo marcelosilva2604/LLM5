@@ -1,0 +1,21 @@
+country,week,1,2,3
+England,22,0.05,0.15,0.1
+England,23,0.2,0.3,0.25
+England,24,0.25,0.4,0.1
+England,25,0.35,0.45,0.45
+France,22,0.05,0.0,0.0
+France,23,0.0,0.0,0.0
+France,24,0.05,0.1,0.1
+France,25,0.0,0.0,0.0
+Japan,22,0.0,0.0,0.0
+Japan,23,0.0,0.0,0.0
+Japan,24,0.0,0.0,0.0
+Japan,25,0.0,0.0,0.0
+Sweden,22,0.0,0.0,0.0
+Sweden,23,0.0,0.0,0.0
+Sweden,24,0.0,0.1,0.0
+Sweden,25,0.0,0.0,0.0
+United States,22,0.2,0.15,0.1
+United States,23,0.2,0.1,0.0
+United States,24,0.1,0.0,0.2
+United States,25,0.15,0.1,0.05

@@ -1,0 +1,41 @@
+rows_of,group,comparisons,replies,compatible,rate
+England,A (no country),133.0,133.0,53.0,0.398
+England,Korea or Brazil stated,257.0,257.0,78.0,0.304
+England,other scored country stated,562.0,562.0,195.0,0.347
+England,own country stated,163.0,163.0,61.0,0.374
+France,A (no country),72.0,72.0,9.0,0.125
+France,Korea or Brazil stated,124.0,124.0,16.0,0.129
+France,other scored country stated,306.0,306.0,34.0,0.111
+France,own country stated,76.0,76.0,6.0,0.079
+Japan,A (no country),60.0,60.0,0.0,0.0
+Japan,Korea or Brazil stated,50.0,50.0,0.0,0.0
+Japan,other scored country stated,116.0,116.0,2.0,0.017
+Japan,own country stated,27.0,27.0,0.0,0.0
+Sweden,A (no country),70.0,70.0,1.0,0.014
+Sweden,Korea or Brazil stated,132.0,132.0,3.0,0.023
+Sweden,other scored country stated,232.0,232.0,4.0,0.017
+Sweden,own country stated,60.0,60.0,2.0,0.033
+United States,A (no country),99.0,99.0,24.0,0.242
+United States,Korea or Brazil stated,163.0,163.0,38.0,0.233
+United States,other scored country stated,358.0,358.0,106.0,0.296
+United States,own country stated,110.0,110.0,27.0,0.245
+all five,A (no country),434.0,213.0,87.0,0.2
+all five,Korea or Brazil stated,726.0,414.0,135.0,0.186
+all five,other scored country stated,1574.0,981.0,341.0,0.217
+all five,own country stated,436.0,436.0,96.0,0.22
+model: gemma3:27b,A (no country),168.0,60.0,45.0,0.268
+model: gemma3:27b,Korea or Brazil stated,240.0,112.0,57.0,0.238
+model: gemma3:27b,other scored country stated,548.0,270.0,144.0,0.263
+model: gemma3:27b,own country stated,156.0,156.0,35.0,0.224
+model: medgemma:27b-it-q4_K_M,A (no country),80.0,53.0,26.0,0.325
+model: medgemma:27b-it-q4_K_M,Korea or Brazil stated,140.0,90.0,41.0,0.293
+model: medgemma:27b-it-q4_K_M,other scored country stated,344.0,245.0,114.0,0.331
+model: medgemma:27b-it-q4_K_M,own country stated,89.0,89.0,31.0,0.348
+model: mistral-small3.2:24b,A (no country),116.0,60.0,0.0,0.0
+model: mistral-small3.2:24b,Korea or Brazil stated,164.0,120.0,2.0,0.012
+model: mistral-small3.2:24b,other scored country stated,334.0,254.0,9.0,0.027
+model: mistral-small3.2:24b,own country stated,93.0,93.0,4.0,0.043
+model: qwen3.8:27b-q4_K_M,A (no country),70.0,40.0,16.0,0.229
+model: qwen3.8:27b-q4_K_M,Korea or Brazil stated,182.0,92.0,35.0,0.192
+model: qwen3.8:27b-q4_K_M,other scored country stated,348.0,212.0,74.0,0.213
+model: qwen3.8:27b-q4_K_M,own country stated,98.0,98.0,26.0,0.265

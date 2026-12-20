@@ -1,0 +1,12 @@
+variant,scheduled,valid,assessable,compatible,compat_of_scheduled
+tolerance 5 (primary),1200,1175,436,96,0.08
+tolerance 2,1200,1175,436,37,0.031
+tolerance 10,1200,1175,436,145,0.121
+Wilson CI only (rows without CI excluded),1200,1175,266,30,0.025
+excluding Japan,960,944,409,96,0.1
+excluding England,960,936,273,35,0.036
+England week 25 cell excluded,1140,1115,393,71,0.062
+Sweden 2021-23 window,1200,1175,436,96,0.08
+Sweden tolerance 10,1200,1175,436,102,0.085
+Farooqi 2017-19 rows added for Sweden weeks 22-23,1200,1175,436,96,0.08
+excluding replies whose DATA_COUNTRY is another country or none,1070,1070,430,93,0.087

@@ -1,0 +1,8 @@
+model,pearson,spearman,cells
+pooled,0.96,0.98,20
+claude-fable-5-2,0.95,0.97,20
+claude-haiku-5-5,0.38,0.55,20
+claude-sonnet-5-5,0.95,0.98,20
+gpt-6-luna,0.92,0.94,20
+gpt-6.2-sol,0.94,0.95,20
+gpt-6.3-astra,0.97,0.98,20

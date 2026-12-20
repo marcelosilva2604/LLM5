@@ -1,0 +1,5 @@
+model,1 year,28 days,7 days,hospital discharge,not stated
+gemma3:27b,1,37,0,260,0
+medgemma:27b-it-q4_K_M,5,16,0,271,0
+mistral-small3.2:24b,258,1,0,41,0
+qwen3.8:27b-q4_K_M,36,79,7,153,10

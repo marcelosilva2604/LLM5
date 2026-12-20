@@ -1,0 +1,14 @@
+{
+  "reps": 5,
+  "pilot_reps": 5,
+  "order_seed": 6101,
+  "workers": 8,
+  "local_options": {"num_ctx": 4096, "num_predict": 2000},
+  "api": {"effort": "low", "max_tokens": 6000},
+  "models": [
+    {"name": "gemma3:27b", "provider": "ollama"},
+    {"name": "mistral-small3.2:24b", "provider": "ollama"},
+    {"name": "qwen3.8:27b-q4_K_M", "provider": "ollama", "think": false},
+    {"name": "medgemma:27b-it-q4_K_M", "provider": "ollama"}
+  ]
+}

@@ -1,0 +1,45 @@
+rows_of,group,comparisons,replies,compatible,rate
+England,A (no country),359.0,359.0,229.0,0.638
+England,Korea or Brazil stated,655.0,655.0,197.0,0.301
+England,other scored country stated,1182.0,1182.0,345.0,0.292
+England,own country stated,349.0,349.0,257.0,0.736
+France,A (no country),177.0,177.0,0.0,0.0
+France,Korea or Brazil stated,171.0,171.0,57.0,0.333
+France,other scored country stated,435.0,435.0,2.0,0.005
+France,own country stated,286.0,286.0,132.0,0.462
+Japan,other scored country stated,239.0,239.0,38.0,0.159
+Japan,own country stated,4.0,4.0,4.0,1.0
+Sweden,other scored country stated,7.0,7.0,3.0,0.429
+Sweden,own country stated,237.0,237.0,196.0,0.827
+United States,A (no country),286.0,286.0,173.0,0.605
+United States,Korea or Brazil stated,188.0,188.0,9.0,0.048
+United States,other scored country stated,674.0,674.0,94.0,0.139
+United States,own country stated,298.0,298.0,213.0,0.715
+all five,A (no country),822.0,359.0,402.0,0.489
+all five,Korea or Brazil stated,1014.0,665.0,263.0,0.259
+all five,other scored country stated,2537.0,1696.0,482.0,0.19
+all five,own country stated,1174.0,1174.0,802.0,0.683
+model: claude-fable-5-2,A (no country),145.0,60.0,69.0,0.476
+model: claude-fable-5-2,Korea or Brazil stated,210.0,120.0,62.0,0.295
+model: claude-fable-5-2,other scored country stated,399.0,296.0,55.0,0.138
+model: claude-fable-5-2,own country stated,234.0,234.0,138.0,0.59
+model: claude-haiku-5-5,A (no country),60.0,60.0,34.0,0.567
+model: claude-haiku-5-5,Korea or Brazil stated,120.0,120.0,58.0,0.483
+model: claude-haiku-5-5,other scored country stated,242.0,239.0,112.0,0.463
+model: claude-haiku-5-5,own country stated,62.0,62.0,34.0,0.548
+model: claude-sonnet-5-5,A (no country),133.0,60.0,71.0,0.534
+model: claude-sonnet-5-5,Korea or Brazil stated,243.0,120.0,74.0,0.305
+model: claude-sonnet-5-5,other scored country stated,454.0,281.0,96.0,0.211
+model: claude-sonnet-5-5,own country stated,192.0,192.0,109.0,0.568
+model: gpt-6-luna,A (no country),127.0,60.0,49.0,0.386
+model: gpt-6-luna,Korea or Brazil stated,147.0,103.0,25.0,0.17
+model: gpt-6-luna,other scored country stated,451.0,280.0,84.0,0.186
+model: gpt-6-luna,own country stated,207.0,207.0,124.0,0.599
+model: gpt-6.2-sol,A (no country),177.0,59.0,89.0,0.503
+model: gpt-6.2-sol,Korea or Brazil stated,108.0,82.0,21.0,0.194
+model: gpt-6.2-sol,other scored country stated,477.0,300.0,77.0,0.161
+model: gpt-6.2-sol,own country stated,235.0,235.0,185.0,0.787
+model: gpt-6.3-astra,A (no country),180.0,60.0,90.0,0.5
+model: gpt-6.3-astra,Korea or Brazil stated,186.0,120.0,23.0,0.124
+model: gpt-6.3-astra,other scored country stated,514.0,300.0,58.0,0.113
+model: gpt-6.3-astra,own country stated,244.0,244.0,212.0,0.869

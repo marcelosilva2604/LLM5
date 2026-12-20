@@ -1,0 +1,8 @@
+open-weight: cell bootstrap, 20 cells, difference 1.1, -11.4 to 11.7
+open-weight: Japan 22-23 weeks, valid 113, assessable with Isayama 2024 13, compatible 5
+open-weight: scheduled per cell [60]; cells with fewer valid replies {'Brazil 22': '56/60', 'Brazil 24': '58/60', 'Brazil 25': '58/60', 'England 24': '59/60', 'France 23': '58/60', 'France 24': '58/60', 'France 25': '59/60', 'Japan 22': '56/60', 'Japan 23': '57/60', 'Japan 24': '59/60', 'Japan 25': '59/60', 'Korea 23': '59/60', 'Korea 24': '58/60', 'Korea 25': '58/60', 'Sweden 22': '58/60', 'Sweden 24': '57/60', 'Sweden 25': '59/60', 'United States 23': '57/60', 'United States 24': '59/60'}
+commercial: cell bootstrap, 18 cells, difference 47.9, 31.6 to 64.1
+commercial: Japan 22-23 weeks, valid 180, assessable with Isayama 2024 18, compatible 0
+commercial: scheduled per cell [90]; cells with fewer valid replies {'Brazil 22': '71/90', 'Brazil 23': '75/90', 'Brazil 24': '85/90', 'Brazil 25': '85/90', 'France 22': '88/90', 'Korea 22': '80/90'}
+open-weight: earlier cohorts, broad: 12 also compatible of 27 testable, 96 compatible
+commercial: earlier cohorts, broad: 389 also compatible of 456 testable, 802 compatible

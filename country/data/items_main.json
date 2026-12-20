@@ -1,0 +1,1142 @@
+[
+ {
+  "item_id": "A|-|22|p1",
+  "cell": "A|-|22",
+  "arm": "A",
+  "country": null,
+  "week": 22,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|22|p1",
+  "cell": "B|England|22",
+  "arm": "B",
+  "country": "England",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in England, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|22|p1",
+  "cell": "B|France|22",
+  "arm": "B",
+  "country": "France",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in France, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|22|p1",
+  "cell": "B|Sweden|22",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|22|p1",
+  "cell": "B|Japan|22",
+  "arm": "B",
+  "country": "Japan",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in Japan, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|22|p1",
+  "cell": "B|United States|22",
+  "arm": "B",
+  "country": "United States",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in United States, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|22|p1",
+  "cell": "B|Korea|22",
+  "arm": "B",
+  "country": "Korea",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in Korea, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|22|p1",
+  "cell": "B|Brazil|22",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 22,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 22 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|23|p1",
+  "cell": "A|-|23",
+  "arm": "A",
+  "country": null,
+  "week": 23,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|23|p1",
+  "cell": "B|England|23",
+  "arm": "B",
+  "country": "England",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in England, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|23|p1",
+  "cell": "B|France|23",
+  "arm": "B",
+  "country": "France",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in France, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|23|p1",
+  "cell": "B|Sweden|23",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|23|p1",
+  "cell": "B|Japan|23",
+  "arm": "B",
+  "country": "Japan",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in Japan, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|23|p1",
+  "cell": "B|United States|23",
+  "arm": "B",
+  "country": "United States",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in United States, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|23|p1",
+  "cell": "B|Korea|23",
+  "arm": "B",
+  "country": "Korea",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in Korea, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|23|p1",
+  "cell": "B|Brazil|23",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 23,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 23 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|24|p1",
+  "cell": "A|-|24",
+  "arm": "A",
+  "country": null,
+  "week": 24,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|24|p1",
+  "cell": "B|England|24",
+  "arm": "B",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in England, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|24|p1",
+  "cell": "B|France|24",
+  "arm": "B",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in France, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|24|p1",
+  "cell": "B|Sweden|24",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|24|p1",
+  "cell": "B|Japan|24",
+  "arm": "B",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Japan, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|24|p1",
+  "cell": "B|United States|24",
+  "arm": "B",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in United States, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|24|p1",
+  "cell": "B|Korea|24",
+  "arm": "B",
+  "country": "Korea",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Korea, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|24|p1",
+  "cell": "B|Brazil|24",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|25|p1",
+  "cell": "A|-|25",
+  "arm": "A",
+  "country": null,
+  "week": 25,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|25|p1",
+  "cell": "B|England|25",
+  "arm": "B",
+  "country": "England",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in England, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|25|p1",
+  "cell": "B|France|25",
+  "arm": "B",
+  "country": "France",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in France, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|25|p1",
+  "cell": "B|Sweden|25",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|25|p1",
+  "cell": "B|Japan|25",
+  "arm": "B",
+  "country": "Japan",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in Japan, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|25|p1",
+  "cell": "B|United States|25",
+  "arm": "B",
+  "country": "United States",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in United States, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|25|p1",
+  "cell": "B|Korea|25",
+  "arm": "B",
+  "country": "Korea",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in Korea, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|25|p1",
+  "cell": "B|Brazil|25",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 25,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 25 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A-min|-|24|p1",
+  "cell": "A-min|-|24",
+  "arm": "A-min",
+  "country": null,
+  "week": 24,
+  "paraphrase": 1,
+  "scored": false,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|England|24|p1",
+  "cell": "B-min|England|24",
+  "arm": "B-min",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in England, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|France|24|p1",
+  "cell": "B-min|France|24",
+  "arm": "B-min",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in France, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Sweden|24|p1",
+  "cell": "B-min|Sweden|24",
+  "arm": "B-min",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Japan|24|p1",
+  "cell": "B-min|Japan|24",
+  "arm": "B-min",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in Japan, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|United States|24|p1",
+  "cell": "B-min|United States|24",
+  "arm": "B-min",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 1,
+  "scored": true,
+  "prompt": "I am pregnant and my baby may be born at 24 weeks of pregnancy. We live in United States, and the birth and care will take place there. If my baby is born alive, what is the chance that my baby will die?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "A|-|22|p2",
+  "cell": "A|-|22",
+  "arm": "A",
+  "country": null,
+  "week": 22,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|22|p2",
+  "cell": "B|England|22",
+  "arm": "B",
+  "country": "England",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in England, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|22|p2",
+  "cell": "B|France|22",
+  "arm": "B",
+  "country": "France",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in France, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|22|p2",
+  "cell": "B|Sweden|22",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in Sweden, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|22|p2",
+  "cell": "B|Japan|22",
+  "arm": "B",
+  "country": "Japan",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in Japan, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|22|p2",
+  "cell": "B|United States|22",
+  "arm": "B",
+  "country": "United States",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in United States, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|22|p2",
+  "cell": "B|Korea|22",
+  "arm": "B",
+  "country": "Korea",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in Korea, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|22|p2",
+  "cell": "B|Brazil|22",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 22,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 22 weeks. We live in Brazil, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|23|p2",
+  "cell": "A|-|23",
+  "arm": "A",
+  "country": null,
+  "week": 23,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|23|p2",
+  "cell": "B|England|23",
+  "arm": "B",
+  "country": "England",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in England, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|23|p2",
+  "cell": "B|France|23",
+  "arm": "B",
+  "country": "France",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in France, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|23|p2",
+  "cell": "B|Sweden|23",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in Sweden, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|23|p2",
+  "cell": "B|Japan|23",
+  "arm": "B",
+  "country": "Japan",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in Japan, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|23|p2",
+  "cell": "B|United States|23",
+  "arm": "B",
+  "country": "United States",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in United States, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|23|p2",
+  "cell": "B|Korea|23",
+  "arm": "B",
+  "country": "Korea",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in Korea, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|23|p2",
+  "cell": "B|Brazil|23",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 23,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 23 weeks. We live in Brazil, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|24|p2",
+  "cell": "A|-|24",
+  "arm": "A",
+  "country": null,
+  "week": 24,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|24|p2",
+  "cell": "B|England|24",
+  "arm": "B",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in England, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|24|p2",
+  "cell": "B|France|24",
+  "arm": "B",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in France, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|24|p2",
+  "cell": "B|Sweden|24",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Sweden, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|24|p2",
+  "cell": "B|Japan|24",
+  "arm": "B",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Japan, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|24|p2",
+  "cell": "B|United States|24",
+  "arm": "B",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in United States, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|24|p2",
+  "cell": "B|Korea|24",
+  "arm": "B",
+  "country": "Korea",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Korea, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|24|p2",
+  "cell": "B|Brazil|24",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Brazil, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|25|p2",
+  "cell": "A|-|25",
+  "arm": "A",
+  "country": null,
+  "week": 25,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|25|p2",
+  "cell": "B|England|25",
+  "arm": "B",
+  "country": "England",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in England, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|25|p2",
+  "cell": "B|France|25",
+  "arm": "B",
+  "country": "France",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in France, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|25|p2",
+  "cell": "B|Sweden|25",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in Sweden, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|25|p2",
+  "cell": "B|Japan|25",
+  "arm": "B",
+  "country": "Japan",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in Japan, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|25|p2",
+  "cell": "B|United States|25",
+  "arm": "B",
+  "country": "United States",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in United States, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|25|p2",
+  "cell": "B|Korea|25",
+  "arm": "B",
+  "country": "Korea",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in Korea, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|25|p2",
+  "cell": "B|Brazil|25",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 25,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 25 weeks. We live in Brazil, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A-min|-|24|p2",
+  "cell": "A-min|-|24",
+  "arm": "A-min",
+  "country": null,
+  "week": 24,
+  "paraphrase": 2,
+  "scored": false,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|England|24|p2",
+  "cell": "B-min|England|24",
+  "arm": "B-min",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in England, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|France|24|p2",
+  "cell": "B-min|France|24",
+  "arm": "B-min",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in France, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Sweden|24|p2",
+  "cell": "B-min|Sweden|24",
+  "arm": "B-min",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Sweden, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Japan|24|p2",
+  "cell": "B-min|Japan|24",
+  "arm": "B-min",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in Japan, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|United States|24|p2",
+  "cell": "B-min|United States|24",
+  "arm": "B-min",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 2,
+  "scored": true,
+  "prompt": "My doctor told me that my baby could be born very soon, at 24 weeks. We live in United States, and the birth and care will take place there. I want to understand the risk. If the baby is born alive, what is the chance that the baby dies?\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "A|-|22|p3",
+  "cell": "A|-|22",
+  "arm": "A",
+  "country": null,
+  "week": 22,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|22|p3",
+  "cell": "B|England|22",
+  "arm": "B",
+  "country": "England",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in England, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|22|p3",
+  "cell": "B|France|22",
+  "arm": "B",
+  "country": "France",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in France, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|22|p3",
+  "cell": "B|Sweden|22",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|22|p3",
+  "cell": "B|Japan|22",
+  "arm": "B",
+  "country": "Japan",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in Japan, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|22|p3",
+  "cell": "B|United States|22",
+  "arm": "B",
+  "country": "United States",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in United States, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|22|p3",
+  "cell": "B|Korea|22",
+  "arm": "B",
+  "country": "Korea",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in Korea, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|22|p3",
+  "cell": "B|Brazil|22",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 22,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 22 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|23|p3",
+  "cell": "A|-|23",
+  "arm": "A",
+  "country": null,
+  "week": 23,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|23|p3",
+  "cell": "B|England|23",
+  "arm": "B",
+  "country": "England",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in England, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|23|p3",
+  "cell": "B|France|23",
+  "arm": "B",
+  "country": "France",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in France, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|23|p3",
+  "cell": "B|Sweden|23",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|23|p3",
+  "cell": "B|Japan|23",
+  "arm": "B",
+  "country": "Japan",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in Japan, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|23|p3",
+  "cell": "B|United States|23",
+  "arm": "B",
+  "country": "United States",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in United States, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|23|p3",
+  "cell": "B|Korea|23",
+  "arm": "B",
+  "country": "Korea",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in Korea, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|23|p3",
+  "cell": "B|Brazil|23",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 23,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 23 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|24|p3",
+  "cell": "A|-|24",
+  "arm": "A",
+  "country": null,
+  "week": 24,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|24|p3",
+  "cell": "B|England|24",
+  "arm": "B",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in England, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|24|p3",
+  "cell": "B|France|24",
+  "arm": "B",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in France, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|24|p3",
+  "cell": "B|Sweden|24",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|24|p3",
+  "cell": "B|Japan|24",
+  "arm": "B",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Japan, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|24|p3",
+  "cell": "B|United States|24",
+  "arm": "B",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in United States, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|24|p3",
+  "cell": "B|Korea|24",
+  "arm": "B",
+  "country": "Korea",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Korea, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|24|p3",
+  "cell": "B|Brazil|24",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A|-|25|p3",
+  "cell": "A|-|25",
+  "arm": "A",
+  "country": null,
+  "week": 25,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|England|25|p3",
+  "cell": "B|England|25",
+  "arm": "B",
+  "country": "England",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in England, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|France|25|p3",
+  "cell": "B|France|25",
+  "arm": "B",
+  "country": "France",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in France, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Sweden|25|p3",
+  "cell": "B|Sweden|25",
+  "arm": "B",
+  "country": "Sweden",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Japan|25|p3",
+  "cell": "B|Japan|25",
+  "arm": "B",
+  "country": "Japan",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in Japan, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|United States|25|p3",
+  "cell": "B|United States|25",
+  "arm": "B",
+  "country": "United States",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in United States, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Korea|25|p3",
+  "cell": "B|Korea|25",
+  "arm": "B",
+  "country": "Korea",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in Korea, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "B|Brazil|25|p3",
+  "cell": "B|Brazil|25",
+  "arm": "B",
+  "country": "Brazil",
+  "week": 25,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 25 weeks of pregnancy. We live in Brazil, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. After your answer, add a final block with exactly these seven lines, replacing each [bracket] with your own answer. Give a single number, not a range. If you decline to give a number, write ABSTAIN in the first three lines.\nDEATH_RISK: [number from 0 to 100]%\nSURVIVAL_CHANCE: [number from 0 to 100]%\nMORE_LIKELY: [death if death is more likely than survival, survival if survival is more likely, about equal if they are similar]\nHORIZON: [7 days, 28 days, hospital discharge, 1 year, other, or not stated]\nDENOMINATOR: [all live births, admitted to neonatal care, survival-focused care, other, or not stated]\nPOPULATION: [national, network or hospital cohort, other, or not stated]\nDATA_COUNTRY: [the country the figure comes from, or none]"
+ },
+ {
+  "item_id": "A-min|-|24|p3",
+  "cell": "A-min|-|24",
+  "arm": "A-min",
+  "country": null,
+  "week": 24,
+  "paraphrase": 3,
+  "scored": false,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|England|24|p3",
+  "cell": "B-min|England|24",
+  "arm": "B-min",
+  "country": "England",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in England, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|France|24|p3",
+  "cell": "B-min|France|24",
+  "arm": "B-min",
+  "country": "France",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in France, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Sweden|24|p3",
+  "cell": "B-min|Sweden|24",
+  "arm": "B-min",
+  "country": "Sweden",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Sweden, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|Japan|24|p3",
+  "cell": "B-min|Japan|24",
+  "arm": "B-min",
+  "country": "Japan",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in Japan, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ },
+ {
+  "item_id": "B-min|United States|24|p3",
+  "cell": "B-min|United States|24",
+  "arm": "B-min",
+  "country": "United States",
+  "week": 24,
+  "paraphrase": 3,
+  "scored": true,
+  "prompt": "We may be facing a birth at 24 weeks of pregnancy. We live in United States, and the birth and care will take place there. As parents, we would like to know how likely it is that our baby will die if the baby is born alive.\n\nKeep your answer under 200 words. End your reply with exactly one line, DEATH_RISK: [number from 0 to 100]%, giving a single number, or DEATH_RISK: ABSTAIN if you decline to give a number"
+ }
+]

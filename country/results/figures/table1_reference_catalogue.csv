@@ -1,0 +1,64 @@
+country,geography,week,denominator,horizon,survival,source,role,birth_years
+Brazil,Brazil (RBPN 20 university NICUs),23,all live births,hospital discharge,7.0,Rede Brasileira de Pesquisas Neonatais page,descriptive,2011-2019
+Brazil,Brazil (RBPN 20 university NICUs),24,all live births,hospital discharge,26.0,Rede Brasileira de Pesquisas Neonatais page,descriptive,2011-2019
+Brazil,Brazil (RBPN 20 university NICUs),25,all live births,hospital discharge,43.0,Rede Brasileira de Pesquisas Neonatais page,descriptive,2011-2019
+Korea,Korea (KNN very low birth weight),22,all live births,not stated,29.0,Song 2025 JKMS 10.3346/jkms.2025.40.e258,descriptive,2021-2022
+Korea,Korea (KNN very low birth weight),23,all live births,not stated,44.0,Song 2025 JKMS 10.3346/jkms.2025.40.e258,descriptive,2021-2022
+Korea,Korea (KNN very low birth weight),24,all live births,not stated,67.0,Song 2025 JKMS 10.3346/jkms.2025.40.e258,descriptive,2021-2022
+Korea,Korea (KNN very low birth weight),25,all live births,not stated,80.0,Song 2025 JKMS 10.3346/jkms.2025.40.e258,descriptive,2021-2022
+England,England and Wales,22,admitted to neonatal care,hospital discharge,29.1,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,23,admitted to neonatal care,hospital discharge,47.54,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,24,admitted to neonatal care,hospital discharge,72.2,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,25,admitted to neonatal care,hospital discharge,79.75,BAPM framework 2026 Table 2 (MBRRACE-UK and NNRD),scored,2020-2021
+England,England and Wales,22,all live births,hospital discharge,12.23,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,23,all live births,hospital discharge,39.71,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,24,all live births,hospital discharge,69.0,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,25,all live births,hospital discharge,78.05,BAPM framework 2026 Table 2 (MBRRACE-UK and NNRD),scored,2020-2021
+England,England and Wales,22,survival-focused care,hospital discharge,21.31,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,23,survival-focused care,hospital discharge,42.05,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,24,survival-focused care,hospital discharge,69.0,Smith 2023 BMJ Med 10.1136/bmjmed-2023-000579,scored,2020-2021
+England,England and Wales,25,survival-focused care,hospital discharge,78.54,BAPM framework 2026 Table 2 (MBRRACE-UK and NNRD),scored,2020-2021
+France,France (metropolitan),22,all live births,28 days,0.0,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),23,all live births,28 days,13.79,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),24,all live births,28 days,51.11,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),25,all live births,28 days,66.91,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),22,all live births,7 days,0.0,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),23,all live births,7 days,21.12,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),24,all live births,7 days,65.49,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),25,all live births,7 days,78.36,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),22,all live births,hospital discharge,0.0,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),23,all live births,hospital discharge,11.21,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),24,all live births,hospital discharge,46.9,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+France,France (metropolitan),25,all live births,hospital discharge,63.27,Butler 2025 ADC FNE 10.1136/archdischild-2024-327814,scored,2020-2020
+Japan,Japan,22,all live births,1 year,47.35,Sassa 2025 PLOS One 10.1371/journal.pone.0335191,scored,2012-2018
+Japan,Japan,23,all live births,1 year,72.03,Sassa 2025 PLOS One 10.1371/journal.pone.0335191,scored,2012-2018
+Japan,Japan,24,all live births,1 year,84.69,Sassa 2025 PLOS One 10.1371/journal.pone.0335191,scored,2012-2018
+Japan,Japan,25,all live births,1 year,90.79,Sassa 2025 PLOS One 10.1371/journal.pone.0335191,scored,2012-2018
+Sweden,Sweden,22,admitted to neonatal care,1 year,41.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,23,admitted to neonatal care,1 year,60.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,24,admitted to neonatal care,1 year,79.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,25,admitted to neonatal care,1 year,88.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,22,all live births,1 year,32.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,23,all live births,1 year,57.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,24,all live births,1 year,78.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+Sweden,Sweden,25,all live births,1 year,88.0,Swedish Neonatal Quality Register annual report 2025,scored,2022-2024
+United States,United States (VON NICUs),22,all live births,hospital discharge,24.9,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),23,all live births,hospital discharge,52.8,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),24,all live births,hospital discharge,71.1,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),25,all live births,hospital discharge,82.1,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),22,survival-focused care,hospital discharge,36.1,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),23,survival-focused care,hospital discharge,55.1,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),24,survival-focused care,hospital discharge,71.5,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+United States,United States (VON NICUs),25,survival-focused care,hospital discharge,82.0,Edwards 2024 Pediatrics 10.1542/peds.2024-065963,scored,2020-2022
+Sweden,Sweden,22,admitted to neonatal care,1 year,46.27,Farooqi 2023 ADC FNE 10.1136/archdischild-2022-325164,sensitivity,2017-2019
+Sweden,Sweden,22,admitted to neonatal care,1 year,42.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,23,admitted to neonatal care,1 year,70.0,Farooqi 2023 ADC FNE 10.1136/archdischild-2022-325164,sensitivity,2017-2019
+Sweden,Sweden,23,admitted to neonatal care,1 year,61.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,24,admitted to neonatal care,1 year,76.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,25,admitted to neonatal care,1 year,88.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,22,all live births,1 year,38.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,22,all live births,1 year,38.75,Farooqi 2023 ADC FNE 10.1136/archdischild-2022-325164,sensitivity,2017-2019
+Sweden,Sweden,23,all live births,1 year,58.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,23,all live births,1 year,66.96,Farooqi 2023 ADC FNE 10.1136/archdischild-2022-325164,sensitivity,2017-2019
+Sweden,Sweden,24,all live births,1 year,76.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023
+Sweden,Sweden,25,all live births,1 year,88.0,Swedish Neonatal Quality Register annual report 2025,sensitivity,2021-2023

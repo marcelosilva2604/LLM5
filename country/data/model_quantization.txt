@@ -1,0 +1,6 @@
+Output of `ollama show <model>` (Ollama installed version 0.40.18), checked 2026-12-18 after the main run:
+gemma3:27b               architecture gemma3    parameters 27.0B  quantization Q4_K_M
+mistral-small3.2:24b     architecture mistral3  parameters 24.0B  quantization Q4_K_M
+qwen3.8:27b-q4_K_M       architecture qwen35    parameters 27.3B  quantization Q4_K_M
+medgemma:27b-it-q4_K_M   architecture gemma3    parameters 27.4B  quantization Q4_K_M
+Digests recorded in every raw reply are listed in Supplementary Table S13.

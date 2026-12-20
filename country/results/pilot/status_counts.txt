@@ -1,0 +1,21 @@
+status                  abstention  inconsistent  malformed  valid
+model                                                             
+gemma3:27b                       0             1          2     27
+medgemma:27b-it-q4_K_M           0             0          0     30
+mistral-small3.2:24b             0             0          0     30
+qwen3.8:27b-q4_K_M               3             0          0     27
+
+hor                 den                      
+1 year              admitted to neonatal care    20
+                    all live births              14
+28 days             admitted to neonatal care     4
+                    all live births               6
+                    survival-focused care         1
+7 days              admitted to neonatal care     1
+                    all live births               1
+hospital discharge  admitted to neonatal care    24
+                    all live births              25
+                    survival-focused care        16
+not stated          all live births               1
+                    survival-focused care         1
+dtype: int64

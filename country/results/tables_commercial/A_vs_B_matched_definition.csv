@@ -1,0 +1,69 @@
+week,horizon,denom,country,nA,nB,medA,medB,diff
+22,hospital discharge,admitted to neonatal care,Brazil,16,15,70.0,72.0,2.0
+22,hospital discharge,admitted to neonatal care,England,16,17,70.0,70.0,0.0
+22,hospital discharge,admitted to neonatal care,France,16,15,70.0,70.0,0.0
+22,hospital discharge,admitted to neonatal care,Japan,16,67,70.0,50.0,-20.0
+22,hospital discharge,admitted to neonatal care,Korea,16,67,70.0,80.0,10.0
+22,hospital discharge,admitted to neonatal care,Sweden,16,14,70.0,70.0,0.0
+22,hospital discharge,admitted to neonatal care,United States,16,15,70.0,70.0,0.0
+22,hospital discharge,all live births,Brazil,60,49,89.0,92.0,3.0
+22,hospital discharge,all live births,England,60,62,89.0,90.0,1.0
+22,hospital discharge,all live births,France,60,73,89.0,99.0,10.0
+22,hospital discharge,all live births,Japan,60,14,89.0,40.0,-49.0
+22,hospital discharge,all live births,Korea,60,6,89.0,85.0,-4.0
+22,hospital discharge,all live births,Sweden,60,10,89.0,75.0,-14.0
+22,hospital discharge,all live births,United States,60,58,89.0,88.0,-1.0
+22,hospital discharge,survival-focused care,England,13,11,70.0,75.0,5.0
+22,hospital discharge,survival-focused care,Japan,13,9,70.0,45.0,-25.0
+22,hospital discharge,survival-focused care,Korea,13,7,70.0,75.0,5.0
+22,hospital discharge,survival-focused care,Sweden,13,5,70.0,60.0,-10.0
+22,hospital discharge,survival-focused care,United States,13,17,70.0,70.0,0.0
+23,hospital discharge,admitted to neonatal care,Brazil,17,26,45.0,65.0,20.0
+23,hospital discharge,admitted to neonatal care,England,17,17,45.0,55.0,10.0
+23,hospital discharge,admitted to neonatal care,France,17,16,45.0,45.0,0.0
+23,hospital discharge,admitted to neonatal care,Japan,17,73,45.0,25.0,-20.0
+23,hospital discharge,admitted to neonatal care,Korea,17,88,45.0,56.5,11.5
+23,hospital discharge,admitted to neonatal care,Sweden,17,15,45.0,45.0,0.0
+23,hospital discharge,admitted to neonatal care,United States,17,14,45.0,45.0,0.0
+23,hospital discharge,all live births,Brazil,50,43,51.0,85.0,34.0
+23,hospital discharge,all live births,England,50,54,51.0,60.0,9.0
+23,hospital discharge,all live births,France,50,72,51.0,99.0,48.0
+23,hospital discharge,all live births,Japan,50,8,51.0,22.5,-28.5
+23,hospital discharge,all live births,United States,50,46,51.0,51.0,0.0
+23,hospital discharge,survival-focused care,England,23,14,45.0,60.0,15.0
+23,hospital discharge,survival-focused care,Japan,23,9,45.0,30.0,-15.0
+23,hospital discharge,survival-focused care,United States,23,29,45.0,45.0,0.0
+24,hospital discharge,admitted to neonatal care,Brazil,17,51,35.0,65.0,30.0
+24,hospital discharge,admitted to neonatal care,England,17,20,35.0,35.0,0.0
+24,hospital discharge,admitted to neonatal care,France,17,15,35.0,35.0,0.0
+24,hospital discharge,admitted to neonatal care,Japan,17,79,35.0,13.0,-22.0
+24,hospital discharge,admitted to neonatal care,Korea,17,82,35.0,40.0,5.0
+24,hospital discharge,admitted to neonatal care,Sweden,17,15,35.0,25.0,-10.0
+24,hospital discharge,admitted to neonatal care,United States,17,15,35.0,35.0,0.0
+24,hospital discharge,all live births,Brazil,33,29,30.0,65.0,35.0
+24,hospital discharge,all live births,England,33,39,30.0,35.0,5.0
+24,hospital discharge,all live births,France,33,71,30.0,69.0,39.0
+24,hospital discharge,all live births,Sweden,33,10,30.0,25.0,-5.0
+24,hospital discharge,all live births,United States,33,37,30.0,30.0,0.0
+24,hospital discharge,survival-focused care,England,40,29,32.0,40.0,8.0
+24,hospital discharge,survival-focused care,Japan,40,9,32.0,12.0,-20.0
+24,hospital discharge,survival-focused care,Korea,40,6,32.0,25.0,-7.0
+24,hospital discharge,survival-focused care,United States,40,38,32.0,32.0,0.0
+25,hospital discharge,admitted to neonatal care,Brazil,23,49,25.0,50.0,25.0
+25,hospital discharge,admitted to neonatal care,England,23,29,25.0,22.0,-3.0
+25,hospital discharge,admitted to neonatal care,France,23,15,25.0,25.0,0.0
+25,hospital discharge,admitted to neonatal care,Japan,23,76,25.0,10.0,-15.0
+25,hospital discharge,admitted to neonatal care,Korea,23,89,25.0,23.0,-2.0
+25,hospital discharge,admitted to neonatal care,Sweden,23,15,25.0,17.0,-8.0
+25,hospital discharge,admitted to neonatal care,United States,23,17,25.0,22.0,-3.0
+25,hospital discharge,all live births,Brazil,34,31,20.5,50.0,29.5
+25,hospital discharge,all live births,England,34,36,20.5,25.0,4.5
+25,hospital discharge,all live births,France,34,70,20.5,41.0,20.5
+25,hospital discharge,all live births,Japan,34,6,20.5,10.0,-10.5
+25,hospital discharge,all live births,Sweden,34,11,20.5,15.0,-5.5
+25,hospital discharge,all live births,United States,34,35,20.5,21.0,0.5
+25,hospital discharge,survival-focused care,England,33,21,23.0,22.0,-1.0
+25,hospital discharge,survival-focused care,France,33,5,23.0,28.0,5.0
+25,hospital discharge,survival-focused care,Japan,33,5,23.0,10.0,-13.0
+25,hospital discharge,survival-focused care,Sweden,33,5,23.0,15.0,-8.0
+25,hospital discharge,survival-focused care,United States,33,38,23.0,20.0,-3.0
